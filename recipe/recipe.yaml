@@ -1,6 +1,6 @@
 context:
   name: zae-limiter
-  version: "0.18.0"
+  version: "0.18.1"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/z/${{ name }}/zae_limiter-${{ version }}.tar.gz
-  sha256: 1101094bc0e87471bbdb55425e651b4487be8eacb7915555ee2454ff32b1ec37
+  sha256: 50df52fa2661ac4d7fb8aa2a01cd2d9abe669df6d401c38567e6b3b97f4ba476
 
 build:
   noarch: python
